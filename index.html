@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>A'LIXE | Coming Soon</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A'LIXE — Yakında yayında. Özenle seçilmiş ürünler, güvenli ödeme, hızlı teslimat." />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", -sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #151515 0, #050505 55%, #000000 100%);
+      color: #f5f5f5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .wrap {
+      max-width: 560px;
+      width: 100%;
+      text-align: center;
+      padding: 32px 24px 28px;
+      border-radius: 28px;
+      background: rgba(5, 5, 5, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 18px 80px rgba(0,0,0,0.9);
+      backdrop-filter: blur(16px);
+    }
+
+    .logo {
+      font-size: 28px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #ffffff;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .logo span {
+      color: #bb86fc;
+    }
+
+    .tagline {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #9b9b9b;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 500;
+      margin-bottom: 10px;
+      color: #fdfdfd;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 1.7;
+      color: #bfbfbf;
+      margin-bottom: 18px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(187, 134, 252, 0.14);
+      color: #d6c6ff;
+      font-size: 11px;
+      margin-bottom: 16px;
+    }
+
+    .pill span.icon {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #bb86fc;
+      box-shadow: 0 0 10px #bb86fc;
+    }
+
+    .email-box {
+      display: flex;
+      gap: 8px;
+      margin: 14px auto 10px;
+      max-width: 360px;
+    }
+
+    .email-box input {
+      flex: 1;
+      padding: 9px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: transparent;
+      color: #f5f5f5;
+      font-size: 12px;
+      outline: none;
+    }
+
+    .email-box input::placeholder {
+      color: #777;
+    }
+
+    .email-box button {
+      padding: 9px 14px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-size: 11px;
+      font-weight: 500;
+      background: #bb86fc;
+      color: #050505;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.14s ease;
+      white-space: nowrap;
+    }
+
+    .email-box button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(187,134,252,0.35);
+      background: #d1a8ff;
+    }
+
+    .footnote {
+      font-size: 9px;
+      color: #6f6f6f;
+      margin-top: 4px;
+    }
+
+    .footer {
+      margin-top: 14px;
+      font-size: 10px;
+      color: #5f5f5f;
+    }
+
+    .footer span {
+      color: #bb86fc;
+    }
+
+    @media (max-width: 480px) {
+      .wrap {
+        padding: 22px 16px 18px;
+        border-radius: 22px;
+      }
+      h1 {
+        font-size: 22px;
+      }
+      p {
+        font-size: 13px;
+      }
+    }
+  </style>
+  <script>
+    function notifyMe(e) {
+      e.preventDefault();
+      const input = document.getElementById('email');
+      if (!input.value.trim()) {
+        alert("Yakında kayıt sistemini açacağız. Şimdilik sadece etrafa söyle 😄");
+        return;
+      }
+      alert("Teşekkürler! A'LIXE yayına girdiğinde haberdar edeceğiz. (Demo mesaj)");
+      input.value = "";
+    }
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <div class="logo">A'<span>LIXE</span></div>
+    <div class="tagline">Selected. Simple. Sharp.</div>
+
+    <div class="pill">
+      <span class="icon"></span>
+      Yakında aktif — A’LIXE mağazası hazırlık aşamasında.
+    </div>
+  
+    <h1>Modern alışveriş deneyimi çok yakında.</h1>
+    <p>
+      A'LIXE; seçilmiş ürünler, net fiyatlar ve güvenli ödeme altyapısıyla yakında yayında.
+      Şu anda altyapıyı kuruyoruz — mağaza açıldığında ilk haber alanlardan olmak ister misin?
+    </p>
+
+    <form class="email-box" onsubmit="notifyMe(event)">
+      <input id="email" type="email" placeholder="E-posta adresin (şimdilik demo)" />
+      <button type="submit">Beni Haberdar Et</button>
+    </form>
+
+    <div class="footnote">
+      Gerçek ödeme & üyelik sistemi A'LIXE paneliyle entegre edildiğinde aktif olacak.
+    </div>
+
+    <div class="footer">
+      © <span>A'LIXE</span> — Altyapı hazırlanıyor. Sakin, temiz ve planlı.
+    </div>
+  </main>
+</body>
+</html> 
